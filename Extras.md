@@ -21,8 +21,7 @@ And while this will indeed work as expected, it is an over-simplification, for t
 * You want the corresponding `removeEventListener` called when you cancel the subscription;
 * You might want to share the DOM event, and not do `addEventListener` on every subscription;
 * You might want to forward the event synchronously, and not asynchronously;
-* You might want to catch all unhandled errors coming from subscribers;
-* etc.
+* You might want to catch all unhandled errors coming from subscribers.
 
 And this is why this library includes file [./src/extras.ts](https://github.com/vitaly-t/sub-events/blob/master/src/extras.ts), to show how you can approach implementing all such details as required.
 To understand the approach better, simply read the source file.
