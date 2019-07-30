@@ -1,4 +1,4 @@
-Currently available resources:
+**Currently available resources:**
 
 * [Extras] - a practical example of wrapping events
 
