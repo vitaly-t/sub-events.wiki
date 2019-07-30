@@ -29,13 +29,13 @@ To understand the approach better, simply read the source file.
 
 ## Including the Extras
 
-To use functions `fromEvent` or `fromSharedEvent` in TypeScript, you can include them like this:
+If you want to use the extra functions in your code, you can include them like this:
 
 ```ts
 import {fromEvent, fromSharedEvent} from 'sub-events/extras';
 ```
 
-And if you want to use them directly in JavaScript, from an HTML page, then after including it as:
+Or when included directly from an HTML page:
 
 ```html
 <script src="./node_modules/sub-events/dist"></script>
