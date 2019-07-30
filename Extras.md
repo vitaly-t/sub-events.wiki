@@ -24,6 +24,8 @@ And while this will indeed work as expected, it is an over-simplification, for t
 * You might want to catch all unhandled errors coming from subscribers;
 * etc.
 
+And this is why this library includes file [./src/extras.ts](https://github.com/vitaly-t/sub-events/blob/master/src/extras.ts), to show how you can approach implementing all such details.
+
 ---
 
 To use functions `fromEvent` or `fromSharedEvent` in TypeScript, you can include them like this:
