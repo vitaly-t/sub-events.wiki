@@ -16,7 +16,7 @@ fromEvent(document, 'click').subscribe((e: Event) => {
 });
 ```
 
-And while this will indeed work as expected, it is a bit of over-simplification, and for the following reasons:
+And while this will indeed work as expected, it is an over-simplification, for these reasons:
 
 * You want the corresponding `removeEventListener` called when you cancel the subscription;
 * You might want to share the DOM event, and not do `addEventListener` on every subscription;
