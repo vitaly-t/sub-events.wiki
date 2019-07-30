@@ -25,7 +25,7 @@ And while this will indeed work as expected, it is an over-simplification, for t
 * etc.
 
 And this is why this library includes file [./src/extras.ts](https://github.com/vitaly-t/sub-events/blob/master/src/extras.ts), to show how you can approach implementing all such details as required.
-To understand the approach better, read the source file.
+To understand the approach better, simply read the source file.
 
 ## Including the Extras
 
