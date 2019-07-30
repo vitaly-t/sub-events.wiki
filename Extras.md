@@ -41,4 +41,4 @@ Or when included directly from an HTML page:
 <script src="./node_modules/sub-events/dist"></script>
 ```
 
-you will have access to both functions via namespace `subEvents.extras`.
+you then will have access to both functions via namespace `subEvents.extras`.
