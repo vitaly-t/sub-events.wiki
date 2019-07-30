@@ -1,4 +1,4 @@
-Wrapping browser events makes for a good practical example, and in the simplest form it can be done as this:
+Wrapping browser events makes for a good practical example, and in the simplest form it can be implemented like this:
 
 ```ts
 function fromEvent(source: Node, event: string): SubEvent<Event> {
