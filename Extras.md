@@ -4,10 +4,10 @@ To use functions `fromEvent` or `fromSharedEvent` in TypeScript, you can include
 import {fromEvent, fromSharedEvent} from 'sub-events/extras';
 ```
 
-And if you want to use them in JavaScript, from an HTML page, then after including it as:
+And if you want to use them directly in JavaScript, from an HTML page, then after including it as:
 
 ```html
-<script src="./sub-events/dist"></script>
+<script src="./node_modules/sub-events/dist"></script>
 ```
 
 you can access both functions from namespace `subEvents.extras`.
