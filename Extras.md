@@ -41,7 +41,7 @@ And if you want to use them directly in JavaScript, from an HTML page, then afte
 <script src="./node_modules/sub-events/dist"></script>
 ```
 
-you can access both functions from namespace `subEvents.extras`.
+you will have access to both functions via namespace `subEvents.extras`.
 
 <!--
 ```ts
