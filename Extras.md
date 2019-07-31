@@ -31,7 +31,7 @@ To understand the approach better, simply read the source file.
 If you want to use the extra functions in your code, you can include them like this:
 
 ```ts
-import {fromEvent, fromSharedEvent} from 'sub-events/extras';
+import {fromEvent, fromSharedEvent} from 'sub-events/dist/src/extras';
 ```
 
 Or when included directly from an HTML page:
