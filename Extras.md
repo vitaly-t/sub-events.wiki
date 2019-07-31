@@ -80,6 +80,8 @@ const sub = onClick.subscribe((e:Event) => {
 sub.cancel(); // cancel subscription when no longer needed
 ```
 
+This approach is generic, applicable to all types of resources.
+
 ---
 
 ### Including the Extras
