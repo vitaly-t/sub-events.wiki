@@ -41,8 +41,8 @@ export function fromEvent(source: Node, event: string): SubEvent<Event> {
  * - we call `addEventListener` whenever the first subscriber has been registered;
  * - we call `removeEventListener` after the last subscription has been cancelled.
  *
- * Such approach is suitable primarily for globally used events, because we need to permanently
- * maintain our subscription for event `onCount`, and so we never cancel it.
+ * Such approach is suitable primarily for globally used events, because we need to
+ * permanently maintain our subscription for event `onCount`, and so we never cancel it.
  *
  * As above, it is a simplified implementation, but you can improve it easily, if needed:
  *  - it assumes that in a browser, you would want to forward events synchronously,
