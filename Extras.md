@@ -37,7 +37,7 @@ export function fromEvent(source: Node, event: string): SubEvent<Event> {
 
 ```js
 /**
- * Example of wrapping global Event-s in a shared manner, based on their subscription count:
+ * Example of wrapping Event-s in a shared manner, based on their subscription count:
  * - we call `addEventListener` whenever the first subscriber has been registered;
  * - we call `removeEventListener` after the last subscription has been cancelled.
  *
