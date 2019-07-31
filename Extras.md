@@ -1,4 +1,4 @@
-The library includes file [./src/extras.ts](https://github.com/vitaly-t/sub-events/blob/master/src/extras.ts) with examples of wrapping browser events in two ways:
+The library includes file [./src/extras.ts](https://github.com/vitaly-t/sub-events/blob/master/src/extras.ts), with examples of wrapping browser events in two ways:
 
 <details>
 <summary><b>fromEvent</b>: one-to-one event wrapping</summary>
