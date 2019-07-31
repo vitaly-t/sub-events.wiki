@@ -68,6 +68,18 @@ export function fromSharedEvent(source: Node, event: string): SubEventCount<Even
 ```
 </details>
 
+The result of both is an event object that can be used like in the example below:
+
+```js
+const onClick = fromEvent(document, 'click'); // creating an event
+
+const sub = onClick.subscribe((e:Event) => {
+    // handling the click event
+});
+
+sub.cancel(); // cancel subscription when no longer needed
+```
+
 ---
 
 ### Including the Extras
