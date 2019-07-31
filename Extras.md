@@ -68,6 +68,8 @@ export function fromSharedEvent(source: Node, event: string): SubEventCount<Even
 ```
 </details>
 
+---
+
 ### Including the Extras
 
 If you want to use the existing extra functions in your code, you can include them like this:
