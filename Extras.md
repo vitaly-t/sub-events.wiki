@@ -50,9 +50,9 @@ export function fromEvent(source: Node, event: string): SubEvent<Event> {
  *  - it does not use `emitSyncSafe` to let you accumulate errors;
  */
 export function fromSharedEvent(source: Node, event: string): SubEventCount<Event> {
-    const sub: SubEventCount<Event> = new SubEventCount();
-    const handler = (e: Event) => sub.emitSync(e);
-    sub.onCount.subscribe(info => {
+    const sec: SubEventCount<Event> = new SubEventCount();
+    const handler = (e: Event) => sec.emitSync(e);
+    sec.onCount.subscribe(info => {
         const start = info.prevCount === 0; // fresh start
         const stop = info.newCount === 0; // no subscriptions left
         if (start) {
@@ -63,7 +63,7 @@ export function fromSharedEvent(source: Node, event: string): SubEventCount<Even
             }
         }
     });
-    return sub;
+    return sec;
 }
 ```
 </details>
