@@ -5,7 +5,8 @@ The author believes that in most cases, the suggested safety is in fact a useles
 The only case where protecting events may be useful is when creating a reusable library/package that exposes events. For such a case you can encapsulate event types, like in the example below.
 
 ```js
-import {ICountOptions, IEventOptions, ISubCountChange, SubEvent, SubEventCount, SubFunction, Subscription} from 'sub-events';
+import {ICountOptions, IEventOptions, ISubCountChange, SubEvent, SubEventCount,
+        SubFunction, Subscription} from 'sub-events';
 
 class ProtectedEvent<T> {
     private event: SubEvent<T>;
