@@ -26,7 +26,7 @@ class MyEventProvider {
     readonly safeEvent: EventConsumer<string>;
 
     constructor() {
-        this.myEvent = new EventConsumer<string>(this._event);
+        this.safeEvent = new EventConsumer<string>(this._event);
     }
 }
 ```
