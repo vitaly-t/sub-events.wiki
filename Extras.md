@@ -71,7 +71,7 @@ This approach is generic, usable for all types of resources.
 
 ### Including the Extras
 
-If you want to use the existing extra functions in your code, you can include them like this:
+If you want to use those extra functions in your code, you can include them like this:
 
 ```ts
 import {fromEvent, fromSharedEvent} from 'sub-events/dist/src/extras';
