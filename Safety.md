@@ -10,7 +10,7 @@ The only case where protecting events may be useful is when creating a reusable 
 ```js
 import {SubEvent, IEventOptions, SubFunction, Subscription} from 'sub-events';
 
-class ProtectedEvent<T> {
+class SecureEvent<T> {
     private event: SubEvent<T>;
 
     constructor(options?: IEventOptions<T>) {
@@ -30,7 +30,7 @@ class ProtectedEvent<T> {
 ```js
 import {SubEventCount, ICountOptions, ISubCountChange, SubFunction, Subscription} from 'sub-events';
 
-class ProtectedEventCount<T> {
+class SecureEventCount<T> {
     private event: SubEventCount<T>;
 
     constructor(options?: ICountOptions<T>) {
