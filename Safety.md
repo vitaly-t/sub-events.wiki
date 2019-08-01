@@ -23,7 +23,7 @@ When you then can use inside your event provider like this:
 ```ts
 class SomeClass {
     private _event: SubEvent<string> = new SubEvent();
-    readonly myEvent: EventConsumer<string>; // safe consumer event
+    readonly safeEvent: EventConsumer<string>;
 
     constructor() {
         this.myEvent = new EventConsumer<string>(this._event);
