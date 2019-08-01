@@ -28,7 +28,8 @@ class SecureEvent<T> {
 <summary>Encapsulating <b>SubEventCount</b></summary>
 
 ```js
-import {SubEventCount, ICountOptions, ISubCountChange, SubFunction, Subscription} from 'sub-events';
+import {SubEventCount, ICountOptions, ISubCountChange, SubFunction,
+        Subscription} from 'sub-events';
 
 class SecureEventCount<T> {
     private event: SubEventCount<T>;
