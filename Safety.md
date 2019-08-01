@@ -4,9 +4,11 @@ The author believes that in most cases, the suggested safety is in fact a useles
 
 The only case where protecting events may be useful is when creating a reusable library/package that exposes events. For such a case you can encapsulate event types, like in the example below.
 
+<details>
+<summary>Encapsulating <b>SubEvent</b></summary>
+
 ```js
-import {ICountOptions, IEventOptions, ISubCountChange, SubEvent, SubEventCount,
-        SubFunction, Subscription} from 'sub-events';
+import {SubEvent, IEventOptions, SubFunction, Subscription} from 'sub-events';
 
 class ProtectedEvent<T> {
     private event: SubEvent<T>;
@@ -19,6 +21,14 @@ class ProtectedEvent<T> {
         return this.event.subscribe(cb);
     }
 }
+```
+</details>
+
+<details>
+<summary>Encapsulating <b>SubEventCount</b></summary>
+
+```js
+import {SubEventCount, ICountOptions, ISubCountChange, SubFunction, Subscription} from 'sub-events';
 
 class ProtectedEventCount<T> {
     private event: SubEventCount<T>;
@@ -36,3 +46,5 @@ class ProtectedEventCount<T> {
     }
 }
 ```
+</details>
+
