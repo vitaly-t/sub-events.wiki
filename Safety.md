@@ -24,7 +24,7 @@ Which you then can use inside your event provider like this:
 class MyEventProvider {
     private _event: SubEvent<string> = new SubEvent();
 
-    readonly safeEvent: EventConsumer<string>;
+    readonly safeEvent: EventConsumer<string>; // safe event accessor
 
     constructor() {
         this.safeEvent = new EventConsumer<string>(this._event);
