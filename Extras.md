@@ -23,7 +23,7 @@ export function fromEvent(source: Node, event: string): SubEvent<Event> {
 </details>
 
 <details>
-<summary><b>fromSharedEvent</b>: shared `Event` wrapping</summary>
+<summary><b>fromSharedEvent</b>: shared <em>Event</em> wrapping</summary>
 
 ```js
 /**
