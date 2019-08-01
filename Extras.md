@@ -1,7 +1,7 @@
-The library includes file [./src/extras.ts](https://github.com/vitaly-t/sub-events/blob/master/src/extras.ts), with examples of wrapping browser events in two ways:
+The library includes file [./src/extras.ts](https://github.com/vitaly-t/sub-events/blob/master/src/extras.ts), with examples of wrapping resources in two ways:
 
 <details>
-<summary><b>fromEvent</b>: one-to-one event wrapping</summary>
+<summary><b>fromEvent</b>: one-to-one `Event` wrapping</summary>
 
 ```js
 /**
@@ -23,7 +23,7 @@ export function fromEvent(source: Node, event: string): SubEvent<Event> {
 </details>
 
 <details>
-<summary><b>fromSharedEvent</b>: shared event wrapping</summary>
+<summary><b>fromSharedEvent</b>: shared `Event` wrapping</summary>
 
 ```js
 /**
