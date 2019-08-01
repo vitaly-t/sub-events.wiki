@@ -65,7 +65,7 @@ const sub = onClick.subscribe((e:Event) => {
 sub.cancel(); // cancel subscription when no longer needed
 ```
 
-This approach is generic, usable for all types of resources.
+This approach is generic, you can wrap any type of resource in the same way.
 
 ---
 
