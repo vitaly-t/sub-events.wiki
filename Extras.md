@@ -1,7 +1,7 @@
 The library includes file [./src/extras.ts](https://github.com/vitaly-t/sub-events/blob/master/src/extras.ts), with examples of wrapping resources in two ways:
 
 <details>
-<summary><b>fromEvent</b>: one-to-one `Event` wrapping</summary>
+<summary><b>fromEvent</b>: one-to-one <em>Event</em> wrapping</summary>
 
 ```js
 /**
