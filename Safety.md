@@ -21,7 +21,7 @@ class EventConsumer<T> {
 When you then can use inside your event provider like this:
 
 ```ts
-class SomeClass {
+class MyEventProvider {
     private _event: SubEvent<string> = new SubEvent();
     readonly safeEvent: EventConsumer<string>;
 
