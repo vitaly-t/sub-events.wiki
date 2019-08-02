@@ -5,3 +5,9 @@ const e = new SubEvent<void>(); // creating event-signal
 
 e.emit(); // triggering event without data
 ```
+
+Or just define the type, if you use it often:
+
+```ts
+type Signal = SubEvent<void>;
+```
