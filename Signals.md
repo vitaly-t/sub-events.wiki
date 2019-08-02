@@ -1,4 +1,4 @@
-A signal is an event that doesn't take any data. In order to create such an event, simply use type `void` explicitly:
+A signal is an event that doesn't use any data. To create such event, use type `void` explicitly:
 
 ```ts
 const e = new SubEvent<void>(); // creating event-signal
