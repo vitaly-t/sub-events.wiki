@@ -1,7 +1,7 @@
 A signal is an event that doesn't use any data. To create such event, use type `void` explicitly:
 
 ```ts
-type Signal = SubEvent<void>;
+class Signal extends SubEvent<void> {}
 
 const s = new Signal(); // creating event-signal
 
