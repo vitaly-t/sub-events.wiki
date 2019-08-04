@@ -5,6 +5,8 @@ The author believes that in most cases, the suggested safety is in fact a useles
 The only case where protecting events may be useful is when creating a reusable library/package that exposes events. For such a case you can create a very simple event consumer:
 
 ```ts
+import {SubEvent, Subscription, SubFunction, ISubOptions} from 'sub-events';
+
 class EventConsumer<T> {
     private event: SubEvent<T>;
 
