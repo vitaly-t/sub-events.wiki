@@ -12,8 +12,8 @@ class EventConsumer<T> {
         this.event = event;
     }
 
-    subscribe(cb: SubFunction<T>): Subscription {
-        return this.event.subscribe(cb);
+    subscribe(cb: SubFunction<T>, options?: ISubOptions): Subscription {
+        return this.event.subscribe(cb, options);
     }
 }
 ```
