@@ -1,4 +1,4 @@
-When you want to receive the event only once, and cancel the subscription immediately, you can do this:
+When you want to receive the event only once, and then cancel the subscription, you can do this:
 
 ```ts
 const sub = event.subscribe(data => {
