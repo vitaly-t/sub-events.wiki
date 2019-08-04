@@ -8,4 +8,7 @@ const sub = event.subscribe(data => {
 });
 ```
 
-This library makes sure that you will not receive the event until subscription has been created.
+This library makes sure that you:
+
+* will not receive the event until subscription has been created;
+* can cancel the subscription while processing its events.
