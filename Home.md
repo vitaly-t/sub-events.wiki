@@ -1,9 +1,11 @@
 **Currently available resources:**
 
-* [Extras] - a practical example of how to use the library.
+* [Extras] - a practical example of using the library.
+* [Once] - once-off event subscription.
 * [Safety] - about events protection.
 * [Signals] - using events as signals.
 
 [Extras]:https://github.com/vitaly-t/sub-events/wiki/Extras
+[Once]:https://github.com/vitaly-t/sub-events/wiki/Once
 [Safety]:https://github.com/vitaly-t/sub-events/wiki/Safety
 [Signals]:https://github.com/vitaly-t/sub-events/wiki/Signals
