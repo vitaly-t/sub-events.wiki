@@ -1,4 +1,4 @@
-If you are exposing events from a reusable library, and want to limit the clients to subscribing only, you can encapsulate events inside an event consumer:
+If you are exposing events from a reusable library, and want to limit the clients to subscribing only, you can encapsulate events inside an event-consumer class:
 
 ```ts
 import {SubEvent, Subscription, SubFunction, ISubOptions} from 'sub-events';
