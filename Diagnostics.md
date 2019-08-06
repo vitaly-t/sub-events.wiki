@@ -1,6 +1,6 @@
 This library has embedded features for diagnosing event subscriptions leakage.
 
-Dead subscriptions result in memory leaking, while emitting events into dead subscriptions can result in a quickly progressing loss of performance.
+Dead subscriptions result in memory leaking, while emitting events into a growing number of dead subscriptions will result in a quickly progressing loss of performance.
 
 First step toward easy subscriptions diagnostics is to [name] all your subscriptions:
 
