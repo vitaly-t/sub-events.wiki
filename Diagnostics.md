@@ -39,7 +39,7 @@ Named Subs: {'sub-one': 1}
 Named Subs: {'sub-one': 1, 'sub-two': 1}
 Named Subs: {'sub-one': 1, 'sub-two': 2}
 ```
-You can use option `minUse` of [getStat] to avoid logging subscriptions with low use counts.
+And you can use option `minUse` of [getStat] to avoid logging subscriptions with low use counts.
 
 [SubEventCount]:https://vitaly-t.github.io/sub-events/classes/subeventcount.html
 [onCount]:https://vitaly-t.github.io/sub-events/classes/subeventcount.html#oncount
