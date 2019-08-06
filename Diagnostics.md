@@ -10,7 +10,7 @@ const sub = event.subscribe(handler, {name: 'sub-name'});
 
 e.g. when subscribing inside a class, you would typically use `{name: MyClass.name}`.
 
-Then use method [getStat] to pull the usage statistics that relies on subscription names. In most cases, this will immediately tell you which subscriptions are leaked and where.
+Then use method [getStat] on the event to pull the usage statistics that relies on subscription names. In most cases, this will immediately tell you which subscriptions are leaked and where.
 
 ---
 
