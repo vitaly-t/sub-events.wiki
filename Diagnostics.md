@@ -10,7 +10,7 @@ const sub = event.subscribe(handler, {name: 'sub-name'});
 
 When subscribing inside a class, you would typically use `{name: MyClass.name}`.
 
-Then use method [getStat] to pull the usage statistics that relies on subscription names. In most cases, this will immediately give you enough information to understand which event subscriptions and where are not being cancelled.
+Then use method [getStat] to pull the usage statistics that relies on subscription names. In most cases, this will immediately tell you which subscriptions are leaked and where.
 
 [getStat]:https://vitaly-t.github.io/sub-events/classes/subevent.html#getstat
 [name]:https://vitaly-t.github.io/sub-events/interfaces/isuboptions.html#name
