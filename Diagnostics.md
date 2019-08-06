@@ -8,7 +8,7 @@ First step toward easy subscriptions diagnostics is to [name] all your subscript
 const sub = event.subscribe(handler, {name: 'sub-name'});
 ```
 
-Then use method [getStat] to pull the usage statistics that relies on subscription names. In most cases this will immediately give you enough information to see which subscriptions and where are not being cancelled.
+Then use method [getStat] to pull the usage statistics that relies on subscription names. In most cases, this will immediately give you enough information to understand which subscriptions and where are not being cancelled.
 
 [getStat]:https://vitaly-t.github.io/sub-events/classes/subevent.html#getstat
 [name]:https://vitaly-t.github.io/sub-events/interfaces/isuboptions.html#name
