@@ -12,6 +12,8 @@ e.g. when subscribing inside a class, you would typically use `{name: MyClass.na
 
 Then use method [getStat] to pull the usage statistics that relies on subscription names. In most cases, this will immediately tell you which subscriptions are leaked and where.
 
+---
+
 In addition, [SubEventCount] exposes [onCount] event to help you manage and track subscriptions.
 
 In the example below we use event [onCount] to output named event counts:
@@ -23,6 +25,19 @@ event.onCount.subscribe((info: ISubCountChange) => {
     const stat = event.getStat();
     console.log('Named Subs:', stat.named);
 });
+
+// generating subscriptions...
+const sub1 = event.subscribe(()=>{}, {name: 'sub-one'});
+const sub2 = event.subscribe(()=>{}, {name: 'sub-two'});
+const sub3 = event.subscribe(()=>{}, {name: 'sub-two'});
+```
+
+This will log:
+
+```sh
+Named Subs: {'sub-one': 1}
+Named Subs: {'sub-one': 1, 'sub-two': 1}
+Named Subs: {'sub-one': 1, 'sub-two': 2}
 ```
 
 [SubEventCount]:https://vitaly-t.github.io/sub-events/classes/subeventcount.html
