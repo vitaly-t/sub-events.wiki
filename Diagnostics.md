@@ -8,7 +8,7 @@ First step toward easy subscriptions diagnostics is to [name] all your subscript
 const sub = event.subscribe(handler, {name: 'sub-name'});
 ```
 
-When subscribing inside a class, you would typically use `{name: MyClass.constructor.name}`.
+When subscribing inside a class, you would typically use `{name: MyClass.name}`.
 
 Then use method [getStat] to pull the usage statistics that relies on subscription names. In most cases, this will immediately give you enough information to understand which event subscriptions and where are not being cancelled.
 
