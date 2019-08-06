@@ -1,9 +1,11 @@
 This library has embedded features for diagnosing event subscriptions leakage.
 
-Leaked subscriptions result in memory leaking, while emitting events into dead subscriptions can result in quickly progressing loss of performance.
+Dead subscriptions result in memory leaking, while emitting events into dead subscriptions can result in quickly progressing loss of performance.
 
-In order to easily diagnose subscription leakage, you should name all subscriptions, by setting option `name` during subscription:
+First step toward easy subscriptions leaking diagnostics is to [name] all your subscriptions:
 
 ```ts
 const sub = event.subscribe(handler, {name: 'sub-name'});
 ```
+
+[name]:https://vitaly-t.github.io/sub-events/interfaces/isuboptions.html#name
