@@ -16,7 +16,7 @@ Then use method [getStat] to pull the usage statistics that relies on subscripti
 
 In addition, [SubEventCount] exposes [onCount] event to help you manage and track subscriptions.
 
-In the example below we use event [onCount] to output named event counts:
+In the example below we use event [onCount] to output named events counts:
 
 ```ts
 const event = new SubEventCount();
