@@ -1,6 +1,6 @@
 Developers often try to compare it to RXJS, which makes it a fair point starting there.
 
-First of all, this library does not try to replace RXJS. It has a much smaller footprint, and with focus on events handling only.
+First of all, this library does not try to replace RXJS. It has a much smaller footprint, with focus on events handling only, and specifics that events often require.
 
 And below is the list of features it offers that do not exist in RXJS.
 
