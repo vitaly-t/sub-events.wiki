@@ -1,4 +1,4 @@
-Practical [examples](https://github.com/vitaly-t/sub-events/blob/master/examples) are part of the project, but not distribution.
+Practical [examples](https://github.com/vitaly-t/sub-events/blob/master/examples) are part of the project, but not included in distribution.
 
 Some useful functions shown there:
 
