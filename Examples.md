@@ -1,4 +1,6 @@
-The library includes file [./src/extras.ts](https://github.com/vitaly-t/sub-events/blob/master/src/extras.ts), with examples of wrapping resources in two ways:
+Practical [examples](https://github.com/vitaly-t/sub-events/blob/master/examples) are part of the project, but not distribution.
+
+Some useful functions shown there:
 
 <details>
 <summary><b>fromEvent</b>: one-to-one <em>Event</em> wrapping example</summary>
@@ -31,9 +33,6 @@ export function fromEvent(source: Node, event: string): SubEvent<Event> {
  * Example of sharing Event-s, based on their subscription count:
  * - we call `addEventListener` whenever the first subscriber has been registered;
  * - we call `removeEventListener` after the last subscription has been cancelled.
- *
- * Such approach is suitable primarily for global resources, because we need to
- * permanently maintain our `onCount` subscription, and so we never cancel it.
  */
 export function fromSharedEvent(source: Node, event: string): SubEventCount<Event> {
     const sec: SubEventCount<Event> = new SubEventCount();
@@ -67,21 +66,3 @@ sub.cancel(); // cancel subscription when no longer needed
 ```
 
 This approach is generic, you can wrap any type of resource in the same way.
-
----
-
-### Including the Extras
-
-If you want to use those extra functions in your code, you can include them like this:
-
-```ts
-import {fromEvent, fromSharedEvent} from 'sub-events/dist/src/extras';
-```
-
-Or when included directly from an HTML page:
-
-```html
-<script src="./node_modules/sub-events/dist"></script>
-```
-
-you then will have access to both functions via namespace `subEvents.extras`.
