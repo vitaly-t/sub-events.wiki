@@ -15,5 +15,15 @@ You can cap the number of subscriptions, and intercept when too many subscriptio
 
 See [Diagnostics], which explains how easy it is to detect leaked event subscriptions with this library.
 
+#### Full control over how to emit events
+
+For sending an event, this library offers 4 methods to choose from, let you pick the one best for your app scenario:
+[emit], [emitSync], [emitSafe] and [emitSyncSafe].
+
 [Diagnostics]:https://github.com/vitaly-t/sub-events/wiki/Diagnostics
 [examples]:https://github.com/vitaly-t/sub-events/tree/master/examples
+[emit]:https://vitaly-t.github.io/sub-events/classes/subevent.html#emit
+[emitSync]:https://vitaly-t.github.io/sub-events/classes/subevent.html#emitsync
+[emitSafe]:https://vitaly-t.github.io/sub-events/classes/subevent.html#emitsafe
+[emitSyncSafe]:https://vitaly-t.github.io/sub-events/classes/subevent.html#emitsyncsafe
+
