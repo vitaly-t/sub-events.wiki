@@ -135,7 +135,7 @@ const sub = onReceive.subscribe(([one, two, three]) => {
     // will get one = 1, two = 2, three = 3
 });
 
-e.emit('receive', 1, 2, 3); // source emitter dispatches data
+e.emit('receive', 1, 2, 3); // source emitter sends data
 
 sub.cancel(); // cancel subscription when no longer needed
 ```
