@@ -4,5 +4,11 @@ First of all, this library does not try to replace RXJS or anything else. It has
 
 And here's the list of features it offers that do not exist in RXJS:
 
-1. Easy subscription monitoring, as one of the key features:
-   * By monitoring the number of subscriptions, you can optimize usage of the resource represented by the event.
+#### Easy subscription monitoring, as one of the key features:
+
+By monitoring the number of subscriptions, you can optimize usage of the resource represented by the event.
+See implementation of methods `fromSharedEvent` and `fromSharedEmitter` from the [examples].
+
+
+
+[examples]:https://github.com/vitaly-t/sub-events/tree/master/examples
