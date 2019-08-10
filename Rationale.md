@@ -20,7 +20,7 @@ For sending an event, this library offers complete flexibility, with 4 methods t
 See [Diagnostics], which explains how easy it is to detect leaked event subscriptions with this library.
 
 [Diagnostics]:https://github.com/vitaly-t/sub-events/wiki/Diagnostics
-[examples]:https://github.com/vitaly-t/sub-events/tree/master/examples
+[examples]:https://github.com/vitaly-t/sub-events/wiki/Examples
 [emit]:https://vitaly-t.github.io/sub-events/classes/subevent.html#emit
 [emitSync]:https://vitaly-t.github.io/sub-events/classes/subevent.html#emitsync
 [emitSafe]:https://vitaly-t.github.io/sub-events/classes/subevent.html#emitsafe
