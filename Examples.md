@@ -1,6 +1,6 @@
 See folder [examples](https://github.com/vitaly-t/sub-events/blob/master/examples) with practical examples shown below (it is not included in distribution).
 
-### For Event
+## For Event
 
 Copied from [examples/from-event.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-event.ts)
 
@@ -67,7 +67,7 @@ const sub = onClick.subscribe((e:Event) => {
 sub.cancel(); // cancel subscription when no longer needed
 ```
 
-### For EventEmitter
+## For EventEmitter
 
 Copied from [examples/from-emitter.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-emitter.ts)
 
