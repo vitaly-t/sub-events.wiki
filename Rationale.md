@@ -17,8 +17,7 @@ See [Diagnostics], which explains how easy it is to detect leaked event subscrip
 
 ### Full control over how to emit events
 
-For sending an event, this library offers 4 methods to choose from, let you pick the one best for your app scenario:
-[emit], [emitSync], [emitSafe] and [emitSyncSafe].
+For sending an event, this library offers 4 methods to choose from, so you can pick the one best suited for the type of the event: [emit], [emitSync], [emitSafe] and [emitSyncSafe].
 
 [Diagnostics]:https://github.com/vitaly-t/sub-events/wiki/Diagnostics
 [examples]:https://github.com/vitaly-t/sub-events/tree/master/examples
