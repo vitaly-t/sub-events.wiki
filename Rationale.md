@@ -13,6 +13,7 @@ You can cap the number of subscriptions, and intercept when too many subscriptio
 
 #### Subscription Leakage Diagnostics
 
+See [Diagnostics], which explains how easy it is to detect leaked event subscriptions with this library.
 
-
+[Diagnostics]:https://github.com/vitaly-t/sub-events/wiki/Diagnostics
 [examples]:https://github.com/vitaly-t/sub-events/tree/master/examples
