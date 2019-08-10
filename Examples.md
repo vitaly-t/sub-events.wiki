@@ -127,17 +127,13 @@ export function fromSharedEmitter(source: EventEmitter, event: string | symbol):
 Both return an event object that can be used like this:
 
 ```js
-// test emitter:
-const emitter = new EventEmitter();
+const e = new EventEmitter(); // our test emitter
 
-const onReceive = fromEmitter(emitter, 'receive'); // creating an event
+const onReceive = fromEmitter(e, 'receive'); // creating an event
 
 const sub = onReceive.subscribe(([one, two, three]) => {
-    // handling the receive event
+    // will get one = 1, two = 2, three = 3
 });
 
-// when the source emitter sends data:
-emitter.emit(1, 2, 3);
-
-sub.cancel(); // cancel subscription when no longer needed
+e.emit(1, 2, 3); // source emitter dispatches data
 ```
