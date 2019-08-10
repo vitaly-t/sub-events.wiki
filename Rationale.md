@@ -13,7 +13,7 @@ You can cap the number of subscriptions, and intercept when too many subscriptio
 
 ### Full control over how to emit events
 
-For sending an event, this library offers 4 methods to choose from, so you can pick the one best suited for your event type: [emit], [emitSync], [emitSafe] and [emitSyncSafe].
+For sending an event, this library offers complete flexibility, with 4 methods to choose from, so you can pick the one best suited for your event type: [emit], [emitSync], [emitSafe] and [emitSyncSafe].
 
 ### Subscriptions leakage diagnostics
 
