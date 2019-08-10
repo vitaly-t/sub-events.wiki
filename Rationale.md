@@ -7,8 +7,7 @@ And here's the list of features it offers that do not exist in RXJS:
 #### Easy subscription monitoring, as one of the key features:
 
 By monitoring the number of subscriptions, you can optimize usage of the resource represented by the event.
-See implementation of methods `fromSharedEvent` and `fromSharedEmitter` from the [examples].
-
+See methods `fromSharedEvent` and `fromSharedEmitter` from the [examples].
 
 
 [examples]:https://github.com/vitaly-t/sub-events/tree/master/examples
