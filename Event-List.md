@@ -18,7 +18,7 @@ Then after creating a class object:
 const events = new Events();
 ```
 
-you can access each event via a string:
+you can access each event via a string, with subscription types controlled:
 
 ```ts
 events.get('first').subscribe((data: number) => {
