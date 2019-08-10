@@ -4,18 +4,18 @@ First of all, this library does not try to replace RXJS. It has a much smaller f
 
 And below is the list of features it offers that do not exist in RXJS.
 
-#### Easy subscription monitoring, as one of the key features.
+### Easy subscription monitoring, as one of the key features.
 
 By monitoring the number of subscriptions, you can optimize usage of the resource represented by the event.
 See methods `fromSharedEvent` and `fromSharedEmitter` in the [examples].
 
 You can cap the number of subscriptions, and intercept when too many subscriptions are created.
 
-#### Subscription Leakage Diagnostics
+### Subscription leakage diagnostics
 
 See [Diagnostics], which explains how easy it is to detect leaked event subscriptions with this library.
 
-#### Full control over how to emit events
+### Full control over how to emit events
 
 For sending an event, this library offers 4 methods to choose from, let you pick the one best for your app scenario:
 [emit], [emitSync], [emitSafe] and [emitSyncSafe].
