@@ -4,7 +4,7 @@ First of all, this library does not try to replace RXJS. It has a tiny footprint
 
 And below is the list of features this library offers that do not exist in RXJS.
 
-### Easy subscription monitoring, as one of the key features
+### Easy subscriptions monitoring - the key feature
 
 By monitoring the number of subscriptions, you can optimize usage of the resource represented by the event.
 See methods `fromSharedEvent` and `fromSharedEmitter` in the [examples].
