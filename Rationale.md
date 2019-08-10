@@ -4,4 +4,5 @@ First of all, this library does not try to replace RXJS or anything else. It has
 
 And here's the list of features it offers that do not exist in RXJS:
 
-..being written...
+1. Easy subscription monitoring, as one of the key features:
+   * By monitoring the number of subscriptions, you can optimize usage of the resource represented by the event.
