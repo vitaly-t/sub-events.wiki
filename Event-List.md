@@ -12,7 +12,7 @@ class Events {
 }
 ```
 
-Then after creating the class:
+Then after creating a class object:
 
 ```ts
 const events = new Events();
