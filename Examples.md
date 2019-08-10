@@ -1,4 +1,4 @@
-See folder [examples](https://github.com/vitaly-t/sub-events/blob/master/examples) with practical examples shown below (it is not included in distribution).
+See folder [examples](https://github.com/vitaly-t/sub-events/blob/master/examples) with practical examples that are shown below (not included in distribution).
 
 ## For Event
 
