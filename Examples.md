@@ -58,7 +58,7 @@ export function fromSharedEvent(source: Node, event: string): SubEventCount<Even
 Both return an event object that can be used like this:
 
 ```js
-const onClick = fromEvent(document, 'click'); // creating an event
+const onClick = fromEvent(document, 'click'); // creating event
 
 const sub = onClick.subscribe((e:Event) => {
     // handling the click event
@@ -129,7 +129,7 @@ Both return an event object that can be used like this:
 ```js
 const e = new EventEmitter(); // our test emitter
 
-const onReceive = fromEmitter(e, 'receive'); // creating an event
+const onReceive = fromEmitter(e, 'receive'); // creating event
 
 const sub = onReceive.subscribe(([one, two, three]) => {
     // will get one = 1, two = 2, three = 3
