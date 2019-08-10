@@ -1,5 +1,3 @@
-**Currently available resources:**
-
 * [Rationale] - why use this library.
 * [Examples] - practical examples of using the library.
 * [Diagnostics] - diagnosing subscriptions leakage.
