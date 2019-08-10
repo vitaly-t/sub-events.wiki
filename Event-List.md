@@ -1,4 +1,4 @@
-When working with a list of events, you may decide to access them by name. Modern TypeScript lets you do this, via `keyof`, while still controlling the event's type.
+When working with a list of events, you may decide to access them by name. Modern TypeScript lets you do this, via `keyof`, while still controlling the event's name and type.
 
 ```ts
 class Events {
