@@ -2,6 +2,8 @@ See folder [examples](https://github.com/vitaly-t/sub-events/blob/master/example
 
 ### For Event
 
+From [examples/from-event.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-event.ts)
+
 <details>
 <summary><b>fromEvent</b>: one-to-one <em>Event</em> wrapping example</summary>
 
@@ -66,6 +68,8 @@ sub.cancel(); // cancel subscription when no longer needed
 ```
 
 ### For EventEmitter
+
+From [examples/from-emitter.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-emitter.ts)
 
 <details>
 <summary><b>fromEmitter</b>: one-to-one <em>EventEmitter</em> wrapping example</summary>
