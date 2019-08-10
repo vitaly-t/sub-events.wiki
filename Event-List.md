@@ -18,18 +18,18 @@ Then after creating the class:
 const events = new Events();
 ```
 
-you can access each event via a string, with strongly-typed subscription:
+you can access each event via a string:
 
 ```ts
 events.get('first').subscribe((data: number) => {
-
+    // data is type-controlled
 });
 
 events.get('second').subscribe((data: string) => {
-
+    // data is type-controlled
 });
 
 events.get('third').subscribe((data: boolean) => {
-
+    // data is type-controlled
 });
 ```
