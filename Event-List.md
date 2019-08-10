@@ -22,14 +22,14 @@ you can access each event via a string:
 
 ```ts
 events.get('first').subscribe((data: number) => {
-    // data is type-controlled
+    // data is strictly-typed
 });
 
 events.get('second').subscribe((data: string) => {
-    // data is type-controlled
+    // data is strictly-typed
 });
 
 events.get('third').subscribe((data: boolean) => {
-    // data is type-controlled
+    // data is strictly-typed
 });
 ```
