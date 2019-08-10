@@ -139,3 +139,6 @@ e.emit(1, 2, 3); // source emitter dispatches data
 
 sub.cancel(); // cancel subscription when no longer needed
 ```
+
+Since `EventEmitter` can emit an array of arguments, we simplified the example by replacing data with an array of values.
+But you can easily modify it to accept a template type, to make subscription more strongly-typed.
