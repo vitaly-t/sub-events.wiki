@@ -9,7 +9,7 @@ And here's the list of features it offers that do not exist in RXJS:
 By monitoring the number of subscriptions, you can optimize usage of the resource represented by the event.
 See methods `fromSharedEvent` and `fromSharedEmitter` in the [examples].
 
-You can easily cap the number of subscriptions, and handle when too many subscriptions are created.
+You can cap the number of subscriptions, and handle when too many subscriptions are created.
 
 #### Subscription Leakage Diagnostics
 
