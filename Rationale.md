@@ -11,13 +11,13 @@ See methods `fromSharedEvent` and `fromSharedEmitter` in the [examples].
 
 You can cap the number of subscriptions, and intercept when too many subscriptions are created.
 
-### Subscription leakage diagnostics
-
-See [Diagnostics], which explains how easy it is to detect leaked event subscriptions with this library.
-
 ### Full control over how to emit events
 
 For sending an event, this library offers 4 methods to choose from, so you can pick the one best suited for the type of the event: [emit], [emitSync], [emitSafe] and [emitSyncSafe].
+
+### Subscription leakage diagnostics
+
+See [Diagnostics], which explains how easy it is to detect leaked event subscriptions with this library.
 
 [Diagnostics]:https://github.com/vitaly-t/sub-events/wiki/Diagnostics
 [examples]:https://github.com/vitaly-t/sub-events/tree/master/examples
