@@ -1,7 +1,7 @@
 * [Rationale] - why use this library.
 * [Examples] - practical examples of using the library.
 * [Diagnostics] - diagnosing subscriptions leakage.
-* [Event List] - access events as a list of names.
+* [Event List] - access events via a list of names.
 * [Once] - once-off event subscription.
 * [Safety] - about events protection.
 * [Signals] - using events as signals.
