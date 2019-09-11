@@ -22,7 +22,4 @@ See [Diagnostics], which explains how easy it is to detect leaked event subscrip
 [Diagnostics]:https://github.com/vitaly-t/sub-events/wiki/Diagnostics
 [Examples]:https://github.com/vitaly-t/sub-events/wiki/Examples
 [emit]:https://vitaly-t.github.io/sub-events/classes/subevent.html#emit
-[emitSync]:https://vitaly-t.github.io/sub-events/classes/subevent.html#emitsync
-[emitSafe]:https://vitaly-t.github.io/sub-events/classes/subevent.html#emitsafe
-[emitSyncSafe]:https://vitaly-t.github.io/sub-events/classes/subevent.html#emitsyncsafe
 
