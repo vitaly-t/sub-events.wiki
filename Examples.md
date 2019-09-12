@@ -1,6 +1,6 @@
 See folder [examples](https://github.com/vitaly-t/sub-events/blob/master/examples) with practical examples that are shown below (not included in distribution).
 
-## From Event
+## From DOM Event
 
 Copied from [examples/from-event.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-event.ts)
 
