@@ -30,7 +30,7 @@ class MyEventProvider {
 }
 ```
 
-Clients can only subscribe to the event, and nothing else:
+Clients of such provider can only subscribe to the event, and nothing else:
 
 ```ts
 const p = new MyEventProvider();
