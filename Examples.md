@@ -152,7 +152,7 @@ But you can easily modify it to accept a template type, to make subscription mor
 It is normal to make use of a custom event class that's best suited for your app. Let's assume that you need to frequently use events with [EmitSchedule] set to `next`, plus `once` subscriptions. Below we implement a simplified event class with methods `emitNext` and `once` for that:
 
 ```ts
-import {EmitSchedule, SubEvent, SubFunction} from 'sub-events';
+import {EmitSchedule, SubEvent, SubFunction, Subscription} from 'sub-events';
 
 class CustomEvent<T> extends SubEvent<T> {
 
@@ -160,11 +160,12 @@ class CustomEvent<T> extends SubEvent<T> {
         this.emit(data, {schedule: EmitSchedule.next});
     }
 
-    public once(cb: SubFunction<T>): void {
+    public once(cb: SubFunction<T>): Subscription {
         const sub = this.subscribe((data: T) => {
             sub.cancel();
             cb(data);
         });
+        return sub;
     }
 }
 ```
