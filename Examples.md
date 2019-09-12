@@ -154,7 +154,7 @@ It is normal to make use of a custom event class that's best suited for your app
 ```ts
 import {EmitSchedule, SubEvent, SubFunction} from 'sub-events';
 
-class MyEvent<T> extends SubEvent<T> {
+class CustomEvent<T> extends SubEvent<T> {
 
     public emitNext(data: T): void {
         this.emit(data, {schedule: EmitSchedule.next});
