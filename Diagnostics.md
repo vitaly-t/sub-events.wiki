@@ -27,18 +27,19 @@ event.onCount.subscribe((info: ISubCountChange) => {
 });
 
 // generating subscriptions...
-const sub1 = event.subscribe(()=>{}, {name: 'sub-one'});
-const sub2 = event.subscribe(()=>{}, {name: 'sub-two'});
-const sub3 = event.subscribe(()=>{}, {name: 'sub-two'});
+const sub1 = event.subscribe(()=>{}, {name: 'one'});
+const sub2 = event.subscribe(()=>{}, {name: 'two'});
+const sub3 = event.subscribe(()=>{}, {name: 'two'});
 ```
 
 This will log:
 
 ```sh
-Named Subs: {'sub-one': 1}
-Named Subs: {'sub-one': 1, 'sub-two': 1}
-Named Subs: {'sub-one': 1, 'sub-two': 2}
+Named Subs: {'one': 1}
+Named Subs: {'one': 1, 'two': 1}
+Named Subs: {'one': 1, 'two': 2}
 ```
+
 And you can use option `minUse` of [getStat] to avoid logging subscriptions with low use counts.
 
 [SubEventCount]:https://vitaly-t.github.io/sub-events/classes/subeventcount.html
