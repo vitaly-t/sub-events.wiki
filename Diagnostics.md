@@ -1,4 +1,4 @@
-This library has embedded features for diagnosing event subscriptions leakage.
+This library has embedded features for diagnosing event subscription leaks.
 
 Dead subscriptions result in memory leaking, while emitting events into a growing number of zombie subscriptions may result in fast performance degradation.
 
