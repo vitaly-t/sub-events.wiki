@@ -149,7 +149,7 @@ But you can easily modify it to accept a template type, to make subscription mor
 
 ## Custom Events
 
-It is quite normal to make use of a custom event class that's best suited for your app. Let's assume that in your app you need to frequently use events with [EmitSchedule] set to `next`, plus `once` subscriptions. Below we implement a simple class with methods `emitNext` and `once` exactly for that:
+It is quite normal to make use of a custom event class that's best suited for your app. Let's assume that in your app you need to frequently use events with [EmitSchedule] set to `next`, plus `once` subscriptions. Below we implement a simple class with methods `emitNext` and `once` for that:
 
 ```ts
 import {EmitSchedule, SubEvent, SubFunction} from 'sub-events';
