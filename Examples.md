@@ -146,3 +146,27 @@ sub.cancel(); // cancel subscription when no longer needed
 
 Since `EventEmitter` can emit an array of arguments, we simplified the example by replacing data with an array of values.
 But you can easily modify it to accept a template type, to make subscription more strongly-typed.
+
+## Custom Events
+
+It is quite normal to make use of a custom event class that's best suited for your app. Let's assume that in your app you need to frequently use events with [EmitSchedule] set to `next`, plus `once` subscriptions. Below we implement a simple class that implements methods `emitNext` and `once` for that:
+
+```ts
+import {EmitSchedule, SubEvent, SubFunction} from 'sub-events';
+
+class MyEvent<T> extends SubEvent<T> {
+
+    public emitNext(data: T): void {
+        this.emit(data, {schedule: EmitSchedule.next});
+    }
+
+    public once(cb: SubFunction<T>): void {
+        const sub = this.subscribe((data: T) => {
+            sub.cancel();
+            cb(data);
+        });
+    }
+}
+```
+
+[EmitSchedule]:https://vitaly-t.github.io/sub-events/enums/emitschedule.html
