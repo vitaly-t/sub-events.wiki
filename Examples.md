@@ -156,8 +156,8 @@ import {EmitSchedule, SubEvent, SubFunction, Subscription} from 'sub-events';
 
 class CustomEvent<T> extends SubEvent<T> {
 
-    public emitNext(data: T): void {
-        this.emit(data, {schedule: EmitSchedule.next});
+    public emitNext(data: T): number {
+        return this.emit(data, {schedule: EmitSchedule.next});
     }
 
     public once(cb: SubFunction<T>): Subscription {
