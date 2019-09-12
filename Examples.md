@@ -9,7 +9,7 @@ Copied from [examples/from-event.ts](https://github.com/vitaly-t/sub-events/blob
 
 ```js
 /**
- * Example of one-to-one DOM `Event` wrapping:
+ * Example of 1-to-1 hot observable DOM `Event` wrapping:
  * - every `subscribe` results in immediate `addEventListener` call;
  * - every `cancel` results in immediate `removeEventListener` call.
  */
@@ -32,7 +32,7 @@ export function fromEvent(source: Node, event: string): SubEvent<Event> {
 
 ```js
 /**
- * Example of sharing Event-s, based on their subscription count:
+ * Example of sharing hot-observable Event-s, based on their subscription count:
  * - we call `addEventListener` whenever the first subscriber has been registered;
  * - we call `removeEventListener` after the last subscription has been cancelled.
  */
@@ -76,7 +76,7 @@ Copied from [examples/from-emitter.ts](https://github.com/vitaly-t/sub-events/bl
 
 ```js
 /**
- * Example of one-to-one `EventEmitter` wrapping:
+ * Example of 1-to-1 hot-observable `EventEmitter` wrapping:
  * - every `subscribe` results in immediate `addListener` call;
  * - every `cancel` results in immediate `removeListener` call.
  *
@@ -102,7 +102,7 @@ export function fromEmitter(source: EventEmitter, event: string | symbol): SubEv
 
 ```js
 /**
- * Example of sharing a named event from `EventEmitter`:
+ * Example of sharing a named 1-to-1 hot observable from `EventEmitter`:
  * - we call `addListener` whenever the first subscriber has been registered;
  * - we call `removeListener` after the last subscription has been cancelled.
  *
