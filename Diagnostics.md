@@ -8,7 +8,7 @@ First step toward easy subscriptions diagnostics is to [name] all your subscript
 const sub = event.subscribe(handler, {name: 'sub-name'});
 ```
 
-e.g. when subscribing inside a class, you would typically use `{name: MyClass.name}`.
+e.g. when subscribing inside a class, you might use `{name: MyClass.name}`.
 
 Then use method [getStat] on the event object to pull the usage statistics that relies on subscription names. In most cases, this will immediately tell you which subscriptions are leaked and where.
 
