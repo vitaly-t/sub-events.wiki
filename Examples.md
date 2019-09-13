@@ -161,11 +161,11 @@ class CustomEvent<T> extends SubEvent<T> {
         return this.emit(data, {schedule});
     }
 
-    public once(cb: SubFunction<T>): Subscription {
+    public once(cb: SubFunction<T>, name?: string): Subscription {
         const sub = this.subscribe((data: T) => {
             sub.cancel();
             cb(data);
-        });
+        }, {name});
         return sub;
     }
 }
