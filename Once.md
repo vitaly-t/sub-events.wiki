@@ -14,6 +14,8 @@ This library makes sure that you:
 2. can cancel the subscription while processing its events;
 3. will receive no events after cancelling the subscription.
 
-And for a complete example, see [fromTimeout] implementation.
+---
+
+And if you to wrap such auto-cancel logic inside an event class, see [fromTimeout] example.
 
 [fromTimeout]:https://github.com/vitaly-t/sub-events/blob/master/examples/from-timeout.ts
