@@ -16,6 +16,6 @@ This library makes sure that you:
 
 ---
 
-And if you to wrap such auto-cancel logic inside an event class, see [fromTimeout] example.
+And if you want to automate such logic inside an event class, see [fromTimeout] example.
 
 [fromTimeout]:https://github.com/vitaly-t/sub-events/blob/master/examples/from-timeout.ts
