@@ -16,7 +16,7 @@ sub.cancel(); // cancel subscription when no longer needed
 
 ## From EventEmitter
 
-EventEmitter wrapper, as copied from [examples/from-emitter.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-emitter.ts), can be used as follows:
+`EventEmitter` wrapper, as copied from [examples/from-emitter.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-emitter.ts), can be used as follows:
 
 ```js
 const e = new EventEmitter(); // our test emitter
