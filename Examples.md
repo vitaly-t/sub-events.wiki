@@ -37,7 +37,7 @@ But you can easily modify it to accept a template type, to make subscription mor
 
 ## From Time Interval
 
-Time-Interval wrapper `fromInterval`, as copied from [examples/from-interval.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-interval.ts), can be used like this:
+Interval wrapper `fromInterval`, as copied from [examples/from-interval.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-interval.ts), can be used like this:
 
 ```js
 const onInterval = fromInterval(1000); // creating event
