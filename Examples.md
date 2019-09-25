@@ -14,6 +14,8 @@ const sub = onClick.subscribe((e:Event) => {
 sub.cancel(); // cancel subscription when no longer needed
 ```
 
+And to share DOM events across all subscribers, use `fromSharedEvent` instead.
+
 ## From EventEmitter
 
 `EventEmitter` wrapper, as copied from [examples/from-emitter.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-emitter.ts), can be used as follows:
@@ -32,6 +34,8 @@ e.emit('receive', 1, 2, 3); // source emitter sends data
 sub.cancel(); // cancel subscription when no longer needed
 ```
 
+And to share events across all subscribers, use `fromSharedEmitter` instead.
+
 Since `EventEmitter` can emit an array of arguments, we simplified the example by replacing data with an array of values.
 But you can easily modify it to accept a template type, to make subscription more strongly-typed.
 
@@ -48,6 +52,8 @@ const sub = onInterval.subscribe((count: number) => {
 
 sub.cancel(); // cancel subscription when no longer needed
 ```
+
+And to share interval events across all subscribers, use `fromSharedInterval` instead.
 
 ## Custom Events
 
