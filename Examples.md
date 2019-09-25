@@ -2,7 +2,7 @@ See folder [examples](https://github.com/vitaly-t/sub-events/blob/master/example
 
 ## From DOM Event
 
-DOM-event wrapper `fromEvent`, as copied from [examples/from-event.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-event.ts), can be used like this:
+DOM-event wrapper `fromEvent`, from [examples/from-event.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-event.ts), can be used like this:
 
 ```js
 const onClick = fromEvent(document, 'click'); // creating event
@@ -18,7 +18,7 @@ And to share DOM events across all subscribers, use `fromSharedEvent` instead.
 
 ## From EventEmitter
 
-`EventEmitter` wrapper, as copied from [examples/from-emitter.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-emitter.ts), can be used as follows:
+`EventEmitter` wrapper, from [examples/from-emitter.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-emitter.ts), can be used as follows:
 
 ```js
 const e = new EventEmitter(); // our test emitter
@@ -39,9 +39,9 @@ And to share events across all subscribers, use `fromSharedEmitter` instead.
 Since `EventEmitter` can emit an array of arguments, we simplified the example by replacing data with an array of values.
 But you can easily modify it to accept a template type, to make subscription more strongly-typed.
 
-## From Time Interval
+## From Interval
 
-Interval wrapper `fromInterval`, as copied from [examples/from-interval.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-interval.ts), can be used like this:
+Interval wrapper `fromInterval`, from [examples/from-interval.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-interval.ts), can be used like this:
 
 ```js
 const onInterval = fromInterval(1000); // creating event
@@ -57,7 +57,7 @@ And to share interval events across all subscribers, use `fromSharedInterval` in
 
 ## From Timeout
 
-Timeout wrapper `fromTimeout`, as copied from [examples/from-timeout.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-timeout.ts), can be used like this:
+Timeout wrapper `fromTimeout`, from [examples/from-timeout.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-timeout.ts), can be used like this:
 
 ```js
 const onTimeout = fromTimeout(1000); // creating Timeout event
