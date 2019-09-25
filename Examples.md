@@ -5,10 +5,10 @@ See folder [examples](https://github.com/vitaly-t/sub-events/blob/master/example
 DOM-event wrapper `fromEvent`, from [examples/from-event.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-event.ts), can be used like this:
 
 ```js
-const onClick = fromEvent(document, 'click'); // creating event
+const onClick = fromEvent(document, 'click'); // creating 'click' event
 
 const sub = onClick.subscribe((e:Event) => {
-    // handling the click event
+    // handling the 'click' event
 });
 
 sub.cancel(); // cancel subscription when no longer needed
@@ -23,7 +23,7 @@ And to share DOM events across all subscribers, use `fromSharedEvent` instead.
 ```js
 const e = new EventEmitter(); // our test emitter
 
-const onReceive = fromEmitter(e, 'receive'); // creating event
+const onReceive = fromEmitter(e, 'receive'); // creating 'receive' event
 
 const sub = onReceive.subscribe(([one, two, three]) => {
     // will get one = 1, two = 2, three = 3
@@ -44,10 +44,10 @@ But you can easily modify it to accept a template type, to make subscription mor
 Interval wrapper `fromInterval`, from [examples/from-interval.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-interval.ts), can be used like this:
 
 ```js
-const onInterval = fromInterval(1000); // creating event
+const onInterval = fromInterval(1000); // creating interval event
 
 const sub = onInterval.subscribe((count: number) => {
-    // handling 1-second interval event
+    // handling the interval event
 });
 
 sub.cancel(); // cancel subscription when no longer needed
@@ -60,14 +60,14 @@ And to share interval events across all subscribers, use `fromSharedInterval` in
 Timeout wrapper `fromTimeout`, from [examples/from-timeout.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-timeout.ts), can be used like this:
 
 ```js
-const onTimeout = fromTimeout(1000); // creating Timeout event
+const onTimeout = fromTimeout(1000); // creating 1-second timeout event
 
 const sub = onTimeout.subscribe(() => {
     // handling the timeout event
 });
 
 // Timeout event auto-cancels the subscription. You would only call
-// cancel yourself, if you want to stop the event from happening:
+// 'cancel' yourself, if you want to stop the event from happening:
 sub.cancel();
 ```
 
