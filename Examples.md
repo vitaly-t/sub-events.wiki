@@ -1,4 +1,4 @@
-See also folder [examples](https://github.com/vitaly-t/sub-events/blob/master/examples) with practical event wrappers.
+See also folder [examples](https://github.com/vitaly-t/sub-events/blob/master/examples) with practical event wrappers for popular hot observables.
 
 ## From DOM Event
 
