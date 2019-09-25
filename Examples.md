@@ -2,7 +2,7 @@ See also folder [examples](https://github.com/vitaly-t/sub-events/blob/master/ex
 
 ## From DOM Event
 
-DOM-event wrapper `fromEvent`, from [examples/from-event.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-event.ts), can be used like this:
+DOM-`Event` wrapper `fromEvent`, from [examples/from-event.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-event.ts), can be used like this:
 
 ```js
 const onClick = fromEvent(document, 'click'); // creating 'click' event
