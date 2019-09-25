@@ -2,7 +2,7 @@ See also folder [examples](https://github.com/vitaly-t/sub-events/blob/master/ex
 
 ## From DOM Event
 
-DOM-`Event` wrapper `fromEvent`, from [examples/from-event.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-event.ts), can be used like this:
+DOM `Event` wrapper `fromEvent` (see [examples/from-event.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-event.ts)) can be used like this:
 
 ```js
 const onClick = fromEvent(document, 'click'); // creating 'click' event
@@ -18,7 +18,7 @@ And to share DOM events across all subscribers, use `fromSharedEvent` instead.
 
 ## From EventEmitter
 
-`EventEmitter` wrapper, from [examples/from-emitter.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-emitter.ts), can be used as follows:
+`EventEmitter` wrapper (see [examples/from-emitter.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-emitter.ts)) can be used as follows:
 
 ```js
 const e = new EventEmitter(); // our test emitter
@@ -41,7 +41,7 @@ But you can easily modify it to accept a template type, to make subscription mor
 
 ## From Interval
 
-Interval wrapper `fromInterval`, from [examples/from-interval.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-interval.ts), can be used like this:
+Interval wrapper `fromInterval` (see [examples/from-interval.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-interval.ts)) can be used like this:
 
 ```js
 const onInterval = fromInterval(1000); // creating interval event
@@ -57,7 +57,7 @@ And to share interval events across all subscribers, use `fromSharedInterval` in
 
 ## From Timeout
 
-Timeout wrapper `fromTimeout`, from [examples/from-timeout.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-timeout.ts), can be used like this:
+Timeout wrapper `fromTimeout` (see [examples/from-timeout.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-timeout.ts)) can be used like this:
 
 ```js
 const onTimeout = fromTimeout(1000); // creating 1-second timeout event
