@@ -35,6 +35,20 @@ sub.cancel(); // cancel subscription when no longer needed
 Since `EventEmitter` can emit an array of arguments, we simplified the example by replacing data with an array of values.
 But you can easily modify it to accept a template type, to make subscription more strongly-typed.
 
+## From Time Interval
+
+Time-Interval wrapper `fromInterval`, as copied from [examples/from-interval.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-interval.ts), can be used like this:
+
+```js
+const onInterval = fromInterval(1000); // creating event
+
+const sub = onInterval.subscribe((count: number) => {
+    // handling 1-second interval event
+});
+
+sub.cancel(); // cancel subscription when no longer needed
+```
+
 ## Custom Events
 
 It is normal to make use of a custom event class that's best suited for your app. Let's assume that you need to frequently use events with [EmitSchedule] set to `next`, plus `once` subscriptions. Example below implements a simplified event class with methods `emitNext` and `once` for that:
