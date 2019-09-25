@@ -55,6 +55,22 @@ sub.cancel(); // cancel subscription when no longer needed
 
 And to share interval events across all subscribers, use `fromSharedInterval` instead.
 
+## From Timeout
+
+Timeout wrapper `fromTimeout`, as copied from [examples/from-timeout.ts](https://github.com/vitaly-t/sub-events/blob/master/examples/from-timeout.ts), can be used like this:
+
+```js
+const onTimeout = fromTimeout(1000); // creating Timeout event
+
+const sub = onTimeout.subscribe(() => {
+    // handling the timeout event
+});
+
+// Timeout event auto-cancels the subscription. You would only call
+// cancel yourself, if you want to stop the event from happening:
+sub.cancel();
+```
+
 ## Custom Events
 
 It is normal to make use of a custom event class that's best suited for your app. Let's assume that you need to frequently use events with [EmitSchedule] set to `next`, plus `once` subscriptions. Example below implements a simplified event class with methods `emitNext` and `once` for that:
