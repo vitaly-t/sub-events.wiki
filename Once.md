@@ -18,4 +18,4 @@ This library makes sure that you:
 
 And if you want to automate such logic inside an event class, see [fromTimeout] example.
 
-[fromTimeout]:https://github.com/vitaly-t/sub-events/blob/master/extras/src/from-timeout.ts
+[fromTimeout]:https://github.com/vitaly-t/sub-events/tree/master/extras
