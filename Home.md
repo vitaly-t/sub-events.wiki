@@ -1,4 +1,3 @@
-* [Rationale] - why use this library.
 * [Examples] - practical examples of using the library.
 * [Diagnostics] - diagnosing subscriptions leakage.
 * [Event List] - access events via a list of names.
@@ -7,7 +6,6 @@
 * [Signals] - using events as signals.
 
 [Event List]:https://github.com/vitaly-t/sub-events/wiki/Event-List
-[Rationale]:https://github.com/vitaly-t/sub-events/wiki/Rationale
 [Examples]:https://github.com/vitaly-t/sub-events/wiki/Examples
 [Diagnostics]:https://github.com/vitaly-t/sub-events/wiki/Diagnostics
 [Once]:https://github.com/vitaly-t/sub-events/wiki/Once
