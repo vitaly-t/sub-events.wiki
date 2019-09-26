@@ -7,7 +7,7 @@ Below are some features of this library, not directly available in RXJS.
 ### Easy subscriptions monitoring
 
 By monitoring the number of subscriptions, you can optimize usage of the resource represented by the event.
-See implementation of [fromSharedEvent], [fromSharedEmitter] and [fromSharedInterval].
+See implementations of [fromSharedEvent], [fromSharedEmitter] and [fromSharedInterval].
 
 You can cap the number of subscriptions, and intercept when too many subscriptions are created.
 
