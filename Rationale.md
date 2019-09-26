@@ -7,7 +7,7 @@ Below are some features of this library, not directly available in RXJS.
 ### Easy subscriptions monitoring
 
 By monitoring the number of subscriptions, you can optimize usage of the resource represented by the event.
-See methods `fromSharedEvent` and `fromSharedEmitter` in the [Examples].
+See implementation of [fromSharedEvent], [fromSharedEmitter] and [fromSharedInterval].
 
 You can cap the number of subscriptions, and intercept when too many subscriptions are created.
 
@@ -19,7 +19,9 @@ For sending events, this library offers generic [emit] method, which through opt
 
 See [Diagnostics], which explains how easy it is to detect leaked event subscriptions with this library.
 
+[fromSharedInterval]:https://github.com/vitaly-t/sub-events/blob/master/extras/src/from-interval.ts
+[fromSharedEvent]:https://github.com/vitaly-t/sub-events/blob/master/extras/src/from-event.ts
+[fromSharedEmitter]:https://github.com/vitaly-t/sub-events/blob/master/extras/src/from-emitter.ts
 [Diagnostics]:https://github.com/vitaly-t/sub-events/wiki/Diagnostics
-[Examples]:https://github.com/vitaly-t/sub-events/wiki/Examples
 [emit]:https://vitaly-t.github.io/sub-events/classes/subevent.html#emit
 
