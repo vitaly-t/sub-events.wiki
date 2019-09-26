@@ -4,7 +4,9 @@ See also folder [extras](https://github.com/vitaly-t/sub-events/blob/master/extr
 
 DOM `Event` wrapper `fromEvent` (see [extras/src/from-event.ts](https://github.com/vitaly-t/sub-events/blob/master/extras/src/from-event.ts)) can be used like this:
 
-```js
+```ts
+import {fromEvent, fromSharedEvent} from 'sub-events/ext';
+
 const onClick = fromEvent(document, 'click'); // creating 'click' event
 
 const sub = onClick.subscribe((e:Event) => {
@@ -20,7 +22,9 @@ And to share DOM events across all subscribers, use `fromSharedEvent` instead.
 
 `EventEmitter` wrapper (see [extras/src/from-emitter.ts](https://github.com/vitaly-t/sub-events/blob/master/extras/src/from-emitter.ts)) can be used as follows:
 
-```js
+```ts
+import {fromEmitter, fromSharedEmitter} from 'sub-events/ext';
+
 const e = new EventEmitter(); // our test emitter
 
 const onReceive = fromEmitter(e, 'receive'); // creating 'receive' event
@@ -43,7 +47,9 @@ But you can easily modify it to accept a template type, to make subscription mor
 
 Interval wrapper `fromInterval` (see [extras/src/from-interval.ts](https://github.com/vitaly-t/sub-events/blob/master/extras/src/from-interval.ts)) can be used like this:
 
-```js
+```ts
+import {fromInterval, fromSharedInterval} from 'sub-events/ext';
+
 const onInterval = fromInterval(1000); // creating interval event
 
 const sub = onInterval.subscribe((count: number) => {
@@ -59,8 +65,10 @@ And to share interval events across all subscribers, use `fromSharedInterval` in
 
 Timeout wrapper `fromTimeout` (see [extras/src/from-timeout.ts](https://github.com/vitaly-t/sub-events/blob/master/extras/src/from-timeout.ts)) can be used like this:
 
-```js
-const onTimeout = fromTimeout(1000); // creating 1-second timeout event
+```ts
+import {fromTimeout, TimeoutEvent} from 'sub-events/ext';
+
+const onTimeout: TimeoutEvent = fromTimeout(1000); // creating 1-second timeout event
 
 const sub = onTimeout.subscribe(() => {
     // handling the timeout event
