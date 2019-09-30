@@ -1,4 +1,4 @@
-Currently, examples within [Extras] (for `fromEmitter` and `fromEvent`) are generic, but they can easily support templates.
+Currently, examples within [Extras] (`fromEmitter` and `fromEvent`) are generic, but they can easily support templates.
 
 In case of `fromEmitter`, it is generic because it supports full array of arguments that can be emitted. But if only the first argument is needed, it can support a template type like this:
 
