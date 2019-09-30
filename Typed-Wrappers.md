@@ -5,7 +5,7 @@ In case of `fromEmitter`, it is generic because it supports full array of argume
 ```ts
 export function fromEmitter<T = unknown>(source: EventEmitter, event: string | symbol, options?: IEmitOptions): SubEvent<T> {
     const onSubscribe = (ctx: ISubContext<T>) => {
-        const handler = (...arg: T[]) => ctx.event.emit(arg[0], options);
+        const handler = (arg: T) => ctx.event.emit(arg, options);
         source.addListener(event, handler);
         ctx.data = handler; // context for the event's lifecycle
     };
