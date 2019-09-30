@@ -1,6 +1,6 @@
 Currently, examples within [Extras] (`fromEmitter` and `fromEvent`) are generic, but they can easily support templates.
 
-In case of `fromEmitter`, it is generic because it supports full array of arguments that can be emitted. But if only the first argument is needed, it can support a template type like this:
+In case of `fromEmitter`, it is generic because it supports full array of arguments that can be emitted by the source. But if only the first argument is needed, it can support a template type like this:
 
 ```ts
 export function fromEmitter<T = unknown>(source: EventEmitter, event: string | symbol, options?: IEmitOptions): SubEvent<T> {
