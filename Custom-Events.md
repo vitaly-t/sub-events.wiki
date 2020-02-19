@@ -13,7 +13,7 @@ class CustomEvent<T> extends SubEvent<T> {
     public once(cb: SubFunction<T>, options?: ISubOptions): Subscription {
         const sub = this.subscribe((data: T) => {
             sub.cancel();
-            return cb.call(options && options.thisArg, data);
+            return cb.call(options?.thisArg, data);
         }, options);
         return sub;
     }
