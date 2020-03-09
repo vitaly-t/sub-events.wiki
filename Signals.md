@@ -8,9 +8,11 @@ const s = new Signal(); // creating event-signal
 s.emit(); // emitting the signal
 ```
 
-And when you need to pass in options, then you would have to use `undefined` for data:
+And when you need to pass in options, your data will have to be `null` or `undefined`:
 
 ```ts
+s.emit(null, {schedule: EmitSchedule.next});
+
 s.emit(undefined, {schedule: EmitSchedule.next});
 ```
 
