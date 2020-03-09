@@ -16,6 +16,17 @@ s.emit(null, {schedule: EmitSchedule.next});
 s.emit(undefined, {schedule: EmitSchedule.next});
 ```
 
+Or you can implement your own signal `trigger` method:
+
+```ts
+class Signal extends SubEvent<void> {
+
+    trigger(options?: IEmitOptions) {
+        return this.emit(null, options);
+    }
+}
+```
+
 When listening for a once-off signal, see methods [once] and [toPromise].
 
 [toPromise]:https://vitaly-t.github.io/sub-events/classes/subevent.html#topromise
