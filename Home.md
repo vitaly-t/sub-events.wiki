@@ -5,6 +5,5 @@
 
 [Event List]:https://github.com/vitaly-t/sub-events/wiki/Event-List
 [Diagnostics]:https://github.com/vitaly-t/sub-events/wiki/Diagnostics
-[Once]:https://github.com/vitaly-t/sub-events/wiki/Once
 [Safety]:https://github.com/vitaly-t/sub-events/wiki/Safety
 [Signals]:https://github.com/vitaly-t/sub-events/wiki/Signals
