@@ -1,4 +1,4 @@
-A signal is an event that doesn't pass any data. To create such event, use type `void` explicitly:
+A signal is an event that doesn't send any data. To create such event, use type `void` explicitly:
 
 ```ts
 class Signal extends SubEvent<void> {} // reusable Signal type
