@@ -8,6 +8,12 @@ const s = new Signal(); // creating event-signal
 s.emit(); // emitting the signal
 ```
 
+And when you need to pass in options, then you would have to use `undefined` for data:
+
+```ts
+s.emit(undefined, {schedule: EmitSchedule.next});
+```
+
 When listening for a once-off signal, see methods [once] and [toPromise].
 
 [toPromise]:https://vitaly-t.github.io/sub-events/classes/subevent.html#topromise
