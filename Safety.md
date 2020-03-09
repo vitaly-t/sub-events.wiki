@@ -13,6 +13,10 @@ class EventConsumer<T> {
     subscribe(cb: SubFunction<T>, options?: ISubOptions): Subscription {
         return this.event.subscribe(cb, options);
     }
+
+    once(cb: SubFunction<T>, options?: ISubOptions): Subscription {
+        return this.event.once(cb, options);
+    }
 }
 ```
 
