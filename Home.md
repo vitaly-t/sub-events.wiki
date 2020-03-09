@@ -2,7 +2,7 @@
 
 * [Diagnostics] - diagnosing subscriptions leakage.
 * [Event List] - access events via a list of names.
-* [Safety] - about events protection.
+* [Safety] - events protection / receive-only events.
 * [Signals] - using events as signals.
 
 [Event List]:https://github.com/vitaly-t/sub-events/wiki/Event-List
