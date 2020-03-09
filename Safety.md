@@ -14,10 +14,6 @@ class EventConsumer<T> {
     subscribe(cb: SubFunction<T>, options?: ISubOptions): Subscription {
         return this.event.subscribe(cb, options);
     }
-
-    once(cb: SubFunction<T>, options?: ISubOptions): Subscription {
-        return this.event.once(cb, options);
-    }
 }
 ```
 
@@ -43,6 +39,4 @@ const p = new MyEventProvider();
 
 const sub = p.safeEvent.subscribe((data:string) => {});
 sub.cancel();
-
-p.safeEvent.once((data:string) => {});
 ```
