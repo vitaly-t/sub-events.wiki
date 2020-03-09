@@ -22,7 +22,7 @@ Or you can implement your own signal `trigger` method:
 class Signal extends SubEvent<void> {
 
     trigger(options?: IEmitOptions) {
-        return this.emit(null, options);
+        return this.emit(undefined, options);
     }
 }
 ```
