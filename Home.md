@@ -1,6 +1,5 @@
 * [Diagnostics] - diagnosing subscriptions leakage.
 * [Event List] - access events via a list of names.
-* [Once] - once-off event subscription.
 * [Safety] - about events protection.
 * [Signals] - using events as signals.
 
