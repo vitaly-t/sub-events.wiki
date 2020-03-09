@@ -1,4 +1,4 @@
-### Some Practical Considerations
+### Practical Considerations
 
 * [Diagnostics] - diagnosing subscriptions leakage.
 * [Event List] - access events via a list of names.
