@@ -4,6 +4,7 @@ If you are exposing events from a reusable library, and want to limit the client
 import {SubEvent, Subscription, SubFunction, ISubOptions} from 'sub-events';
 
 class EventConsumer<T> {
+
     private event: SubEvent<T>;
 
     constructor(event: SubEvent<T>) {
@@ -24,6 +25,7 @@ Example of using it inside an event provider:
 
 ```ts
 class MyEventProvider {
+
     private _event: SubEvent<string> = new SubEvent();
 
     readonly safeEvent: EventConsumer<string>; // safe event access
