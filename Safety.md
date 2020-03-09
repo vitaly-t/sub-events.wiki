@@ -38,6 +38,9 @@ Clients of such event provider can only subscribe to the event, and nothing else
 
 ```ts
 const p = new MyEventProvider();
+
 const sub = p.safeEvent.subscribe((data:string) => {});
 sub.cancel();
+
+p.safeEvent.once((data:string) => {});
 ```
