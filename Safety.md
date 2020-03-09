@@ -21,7 +21,7 @@ class EventConsumer<T> {
 }
 ```
 
-Example of using it inside any kind of event provider:
+Example of using it inside any kind of event provider, like a component:
 
 ```ts
 class MyEventProvider {
