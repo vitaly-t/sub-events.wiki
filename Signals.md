@@ -19,6 +19,8 @@ s.emit(undefined, {schedule: EmitSchedule.next});
 Or you can implement your own signal `trigger` method:
 
 ```ts
+import {SubEvent, IEmitOptions} from 'sub-events';
+
 class Signal extends SubEvent<void> {
 
     trigger(options?: IEmitOptions) {
