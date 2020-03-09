@@ -8,7 +8,7 @@ const s = new Signal(); // creating event-signal
 s.emit(); // emitting the signal
 ```
 
-When listening for a once-off signal, method [toPromise] can also be useful.
+When listening for a once-off signal, see methods [once] and [toPromise].
 
 [toPromise]:https://vitaly-t.github.io/sub-events/classes/subevent.html#topromise
-
+[once]:https://vitaly-t.github.io/sub-events/classes/subevent.html#once
