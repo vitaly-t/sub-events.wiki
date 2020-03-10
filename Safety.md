@@ -7,7 +7,7 @@ type EventConsumer<T = unknown, E extends SubEvent<T> = SubEvent<T>>
                    = Omit<E, 'emit' | 'cancelAll'>;
 ```
 
-The [EventConsumer] example then can be updated into the following:
+The [EventConsumer] example then would be updated into the following:
 
 ```ts
 class MyComponent {
