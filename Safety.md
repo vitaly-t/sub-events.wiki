@@ -20,7 +20,7 @@ class MyComponent {
         this.safeEvent = this.event;
 
         // clients won't have access to methods "emit" and "cancelAll" for "safeEvent",
-        // unless they simply re-cast it to type "any".
+        // unless they simply re-cast it into type "any".
     }
 }
 ```
