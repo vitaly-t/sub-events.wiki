@@ -26,7 +26,7 @@ class MyComponent {
 ```
 
 As per the comments in the code, with this approach clients can still do `(safeEvent as any).emit()`,
-and this is why use of the pre-defined [EventConsumer] class is a safer and better option.
+and this is why use of the pre-defined [EventConsumer] class is a safer option.
 
 [Omit]:https://www.typescriptlang.org/docs/handbook/utility-types.html#omittk
 [cancelAll]:https://vitaly-t.github.io/sub-events/classes/subevent.html#cancelall
