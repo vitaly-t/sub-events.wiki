@@ -19,8 +19,8 @@ class MyComponent {
     constructor() {
         this.safeEvent = this.event;
 
-        // clients won't have access to methods "emit" and "cancelAll"
-        // for "safeEvent", unless they re-cast it to type "any".
+        // clients won't have access to methods "emit" and "cancelAll" for "safeEvent",
+        // unless they simply re-cast it to type "any".
     }
 }
 ```
