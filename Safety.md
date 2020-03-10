@@ -4,7 +4,7 @@ Class [EventConsumer] encapsulates an event object, to hide methods [emit] and [
 
 ```ts
 type EventConsumer<T = unknown, E extends SubEvent<T> = SubEvent<T>>
-          = Omit<E, 'emit' | 'cancelAll'>;
+                   = Omit<E, 'emit' | 'cancelAll'>;
 ```
 
 [Omit]:https://www.typescriptlang.org/docs/handbook/utility-types.html#omittk
