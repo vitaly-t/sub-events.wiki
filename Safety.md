@@ -7,6 +7,27 @@ type EventConsumer<T = unknown, E extends SubEvent<T> = SubEvent<T>>
                    = Omit<E, 'emit' | 'cancelAll'>;
 ```
 
+The [EventConsumer] example then can be updated into the following:
+
+```ts
+class MyComponent {
+
+    private event: SubEvent<string> = new SubEvent(); // internal, send-receive event
+
+    readonly safeEvent: EventConsumer<string>; // public, receive-only accessor
+
+    constructor() {
+        this.safeEvent = this.event;
+
+        // clients won't have access to methods "emit" and "cancelAll"
+        // for "safeEvent", unless they re-cast it to type "any".
+    }
+}
+```
+
+As per the comments in the code, with this approach clients can still do `(safeEvent as any).emit()`,
+and this is why use of the pre-defined [EventConsumer] class is a better option.
+
 [Omit]:https://www.typescriptlang.org/docs/handbook/utility-types.html#omittk
 [cancelAll]:https://vitaly-t.github.io/sub-events/classes/subevent.html#cancelall
 [emit]:https://vitaly-t.github.io/sub-events/classes/subevent.html#emit
