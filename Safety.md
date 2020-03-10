@@ -1,6 +1,6 @@
 If you are exposing events from a reusable library or component, and want to limit clients to receiving events only, you can make use of generic [EventConsumer] class provided with the library.
 
-Class [EventConsumer] encapsulates an event object, to hide methods [emit] and [cancelAll] physically, so even a JavaScript client can't access those. But if you only care about TypeScript type checking, then you can instead use TypeScript's standard [Omit] helper:
+Class [EventConsumer] encapsulates an event object, to hide methods [emit] and [cancelAll] physically, so even a JavaScript client can't access those. But if you only care about TypeScript type checking, then you can instead define your own `EventConsumer`, via TypeScript's standard [Omit] helper:
 
 ```ts
 type EventConsumer<T = unknown, E extends SubEvent<T> = SubEvent<T>>
