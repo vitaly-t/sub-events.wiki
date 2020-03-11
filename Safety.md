@@ -16,7 +16,7 @@ class MyComponent {
 
     get safeEvent() {
         // clients won't have access to methods "emit" and "cancelAll",
-        // unless they simply re-cast it into type "any".
+        // unless they simply re-cast the type.
         return this.event as EventConsumer<string>;
     }
 }
