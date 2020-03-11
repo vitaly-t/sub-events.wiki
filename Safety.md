@@ -36,4 +36,5 @@ while the version with [Omit] approach allows it. Those are the cons and pro-s t
 [cancelAll]:https://vitaly-t.github.io/sub-events/classes/subevent.html#cancelall
 [emit]:https://vitaly-t.github.io/sub-events/classes/subevent.html#emit
 [EventConsumer]:https://vitaly-t.github.io/sub-events/classes/eventconsumer.html
+[SubEvent]:https://vitaly-t.github.io/sub-events/classes/subevent.html
 
