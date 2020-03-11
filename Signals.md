@@ -29,7 +29,7 @@ class Signal extends SubEvent<void> {
 }
 ```
 
-When listening for a once-off signal, see methods [once] and [toPromise].
+When listening for a once-off signal, see also methods [once] and [toPromise].
 
 [toPromise]:https://vitaly-t.github.io/sub-events/classes/subevent.html#topromise
 [once]:https://vitaly-t.github.io/sub-events/classes/subevent.html#once
