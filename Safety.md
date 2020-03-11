@@ -14,13 +14,10 @@ class MyComponent {
 
     private event: SubEvent<string> = new SubEvent(); // internal, send-receive event
 
-    readonly safeEvent: EventConsumer<string>; // public, receive-only accessor
-
-    constructor() {
-        this.safeEvent = this.event;
-
-        // clients won't have access to methods "emit" and "cancelAll" for "safeEvent",
+    get safeEvent() {
+        // clients won't have access to methods "emit" and "cancelAll",
         // unless they simply re-cast it into type "any".
+        return this.event as EventConsumer<string>;
     }
 }
 ```
