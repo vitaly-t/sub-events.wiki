@@ -30,7 +30,7 @@ and this is why use of the pre-defined [EventConsumer] class is a safer option.
 
 However, if you want to expose an event class derived from [SubEvent], with additional methods available
 to the client, you cannot do it via pre-defined [EventConsumer], because it is non-extendable,
-while the [Omit] approach allows it. Those are the cons and pro-s to consider.
+while the [Omit] approach allows it. Those are the cons and pros to consider.
 
 [Omit]:https://www.typescriptlang.org/docs/handbook/utility-types.html#omittk
 [cancelAll]:https://vitaly-t.github.io/sub-events/classes/subevent.html#cancelall
