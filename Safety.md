@@ -30,8 +30,8 @@ to the client, you cannot do it via pre-defined [EventConsumer], because it is n
 while the [Omit] approach allows it. Those are the cons and pros to consider.
 
 [Omit]:https://www.typescriptlang.org/docs/handbook/utility-types.html#omittk
-[cancelAll]:https://vitaly-t.github.io/sub-events/classes/subevent.html#cancelall
-[emit]:https://vitaly-t.github.io/sub-events/classes/subevent.html#emit
-[EventConsumer]:https://vitaly-t.github.io/sub-events/classes/eventconsumer.html
-[SubEvent]:https://vitaly-t.github.io/sub-events/classes/subevent.html
+[cancelAll]:https://vitaly-t.github.io/sub-events/classes/SubEvent.html#cancelAll
+[emit]:https://vitaly-t.github.io/sub-events/classes/SubEvent.html#emit
+[EventConsumer]:https://vitaly-t.github.io/sub-events/classes/EventConsumer.html
+[SubEvent]:https://vitaly-t.github.io/sub-events/classes/SubEvent.html
 
