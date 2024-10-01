@@ -42,7 +42,7 @@ Named Subs: {'one': 1, 'two': 2}
 
 And you can use option `minUse` of [getStat] to avoid logging subscriptions with low use counts.
 
-[SubEventCount]:https://vitaly-t.github.io/sub-events/classes/subeventcount.html
+[SubEventCount]:https://vitaly-t.github.io/sub-events/classes/SubEventCount.html
 [onCount]:https://vitaly-t.github.io/sub-events/classes/SubEventCount.html#onCount
 [getStat]:https://vitaly-t.github.io/sub-events/classes/SubEvent.html#getStat
 [name]:https://vitaly-t.github.io/sub-events/interfaces/ISubOptions.html
